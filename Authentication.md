@@ -1,4 +1,3 @@
-# Authentication
 ## What do we use?
 The Authentication will follow the [JWT](https://jwt.io/introduction/) (JSON Web Token) authentication mechanism.
 
