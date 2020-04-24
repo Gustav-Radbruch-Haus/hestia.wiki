@@ -7,7 +7,7 @@ Therefore you will have to store 2 Tokens:
 
 So if you'll receive a HTTP-401 Error refresh your token. If that is not possible, then you need to reauthenticate.
 
-**Make shure that ALL traffic is done over HTTPS!**
+**Make sure that ALL traffic is done over HTTPS!**
 
 ## How do I authenticate?
 
